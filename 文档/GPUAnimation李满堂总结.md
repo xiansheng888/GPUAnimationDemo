@@ -31,6 +31,7 @@ public class GpuAnimation : MonoBehaviour
             transform.SetParent(boneTransform, false);
         }
     }
+}
 
 ```
 
