@@ -1,5 +1,5 @@
 原项目地址：
-https://github.com/xiansheng888/GpuAnimation_genechiu
+https://github.com/genechiu/GpuAnimation
 
 
 # 特性
